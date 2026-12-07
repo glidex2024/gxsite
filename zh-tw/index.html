@@ -59,10 +59,10 @@
     "sameAs": []
   }
   </script>
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/style.css?v=20261207-qr">
   <link rel="stylesheet" href="/mobile-optimization.css">
   <link rel="stylesheet" href="/mobile-override.css">
-  <link rel="stylesheet" href="/qr-modal.css">
+  <link rel="stylesheet" href="/qr-modal.css?v=20261207-qr">
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <link rel="stylesheet" href="/home.css">
@@ -1180,19 +1180,19 @@
     
     <!-- 聯絡選項 -->
     <div class="contact-options" id="contactOptions">
-      <div class="contact-option wechat" data-tooltip="微信聯絡" data-action="/wechat">
+      <div class="contact-option wechat" data-tooltip="微信聯絡" data-action="wechat">
         <span class="option-icon">💬</span>
         <span class="option-text">WeChat</span>
       </div>
-      <div class="contact-option line" data-tooltip="LINE聯絡" data-action="/line">
+      <div class="contact-option line" data-tooltip="LINE聯絡" data-action="line">
         <span class="option-icon">📱</span>
         <span class="option-text">LINE</span>
       </div>
-      <div class="contact-option whatsapp" data-tooltip="WhatsApp聯絡" data-action="/whatsapp">
+      <div class="contact-option whatsapp" data-tooltip="WhatsApp聯絡" data-action="whatsapp">
         <span class="option-icon">💬</span>
         <span class="option-text">WhatsApp</span>
       </div>
-      <div class="contact-option xhs" data-tooltip="小紅書" data-action="/xhs">
+      <div class="contact-option xhs" data-tooltip="小紅書" data-action="xhs">
         <span class="option-icon">📕</span>
         <span class="option-text">小紅書</span>
       </div>
@@ -1373,28 +1373,28 @@
     // 聯絡方式開啟函式
     function openWeChat() {
       console.log('開啟微信聯絡');
-      showQRCode('image/qrcode/1.PNG', 'WeChat', '微信聯絡');
+      showQRCode('/image/qrcode/1.PNG', 'WeChat', '微信聯絡');
     }
     
     function openLine() {
       console.log('開啟LINE聯絡');
-      showQRCode('image/qrcode/2.JPG', 'LINE', 'LINE聯絡');
+      showQRCode('/image/qrcode/2.JPG', 'LINE', 'LINE聯絡');
     }
     
     function openWhatsApp() {
       console.log('開啟WhatsApp聯絡');
-      showQRCode('image/qrcode/3.PNG', 'WhatsApp', 'WhatsApp聯絡');
+      showQRCode('/image/qrcode/3.PNG', 'WhatsApp', 'WhatsApp聯絡');
     }
     
     function openXHS() {
       console.log('開啟小紅書');
-      showQRCode('image/qrcode/4.jpeg', '小紅書', '小紅書賬號');
+      showQRCode('/image/qrcode/4.jpeg', '小紅書', '小紅書賬號');
     }
     
     // 顯示預約微信二維碼彈窗
     function showWeChatQR() {
       console.log('showWeChatQR函式被呼叫');
-      showQRCode('image/qrcode/1.PNG', '微信預約', '請掃描二維碼新增微信進行課程預約');
+      showQRCode('/image/qrcode/1.PNG', '微信預約', '請掃描二維碼新增微信進行課程預約');
     }
     
     // 顯示二維碼彈窗

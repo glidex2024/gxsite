@@ -2594,10 +2594,6 @@ main {
 
 /* 移动端优化 */
 @media (max-width: 768px) {
-  /* 暂时隐藏右下角Contact按钮 - 保留代码以便之后恢复 */
-  .contact-float {
-    display: none !important;
-  }
 
   .contact-options {
     bottom: 90px;
@@ -2608,9 +2604,6 @@ main {
     backdrop-filter: none !important;
     -webkit-backdrop-filter: none !important;
     z-index: 10002 !important;
-    /* 强制显示属性 */
-    visibility: visible !important;
-    display: flex !important;
   }
   
   /* 显示状态仍由 .show 控制，不在这里强制 display/visibility */

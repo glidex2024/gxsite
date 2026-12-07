@@ -22,10 +22,10 @@
   <link rel="icon" type="image/png" sizes="64x64" href="/image/logo/favicon-64.png">
   
   <link rel="canonical" href="https://glidex.net/zh-tw/gallery">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/style.css?v=20261207-qr">
   <link rel="stylesheet" href="/mobile-optimization.css">
   <link rel="stylesheet" href="/mobile-override.css">
-  <link rel="stylesheet" href="/qr-modal.css">
+  <link rel="stylesheet" href="/qr-modal.css?v=20261207-qr">
   <style>
     
     /* 跨平台字體渲染優化 */
@@ -420,26 +420,26 @@
     // 聯繫方式打開函數
     function openWeChat() {
       console.log('打開微信聯繫');
-      showQRCode('image/qrcode/1.PNG', 'WeChat', '微信聯繫');
+      showQRCode('/image/qrcode/1.PNG', 'WeChat', '微信聯繫');
     }
     
     function openLine() {
       console.log('打開LINE聯繫');
-      showQRCode('image/qrcode/2.JPG', 'LINE', 'LINE聯繫');
+      showQRCode('/image/qrcode/2.JPG', 'LINE', 'LINE聯繫');
     }
     
     function openWhatsApp() {
       console.log('打開WhatsApp聯繫');
-      showQRCode('image/qrcode/3.PNG', 'WhatsApp', 'WhatsApp聯繫');
+      showQRCode('/image/qrcode/3.PNG', 'WhatsApp', 'WhatsApp聯繫');
     }
     function openXHS() {
       console.log('打開小紅書');
-      showQRCode('image/qrcode/4.jpeg', '小紅書', '小紅書賬號');
+      showQRCode('/image/qrcode/4.jpeg', '小紅書', '小紅書賬號');
     }
     
     // 顯示預約微信二維碼彈窗
     function showWeChatQR() {
-      showQRCode('image/qrcode/1.PNG', '微信預約', '請掃描二維碼添加微信進行課程預約');
+      showQRCode('/image/qrcode/1.PNG', '微信預約', '請掃描二維碼添加微信進行課程預約');
     }
     
     // 顯示二維碼彈窗

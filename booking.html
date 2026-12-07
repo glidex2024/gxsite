@@ -19,10 +19,10 @@
   
   <link rel="canonical" href="https://glidex.net/booking.html">
   <!-- 与全站相同的 CSS -->
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/style.css?v=20261207-qr">
   <link rel="stylesheet" href="/mobile-optimization.css">
   <link rel="stylesheet" href="/mobile-override.css">
-  <link rel="stylesheet" href="/qr-modal.css">
+  <link rel="stylesheet" href="/qr-modal.css?v=20261207-qr">
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
   <!-- Google tag -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-B3XF10TFX1"></script>
@@ -661,6 +661,25 @@
 
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script>
+    (function () {
+      const main = document.getElementById('contactMainBtn');
+      const options = document.getElementById('contactOptions');
+      const images = { '/wechat': '1.PNG', '/line': '2.JPG', '/whatsapp': '3.PNG', '/xhs': '4.jpeg' };
+      main.addEventListener('click', function (e) { e.stopPropagation(); options.classList.toggle('show'); });
+      options.addEventListener('click', function (e) {
+        const item = e.target.closest('.contact-option');
+        if (!item || !images[item.dataset.action]) return;
+        const modal = document.createElement('div');
+        modal.className = 'qr-modal';
+        modal.innerHTML = '<div class="qr-modal-content"><div class="qr-modal-header"><h3></h3><button class="qr-modal-close" type="button">&times;</button></div><div class="qr-modal-body"><img class="qr-image" alt="QR Code"></div></div>';
+        modal.querySelector('h3').textContent = item.querySelector('.option-text').textContent;
+        modal.querySelector('img').src = '/image/qrcode/' + images[item.dataset.action];
+        document.body.appendChild(modal);
+        requestAnimationFrame(function () { modal.classList.add('show'); });
+        modal.addEventListener('click', function (event) { if (event.target === modal || event.target.closest('.qr-modal-close')) modal.remove(); });
+      });
+      document.addEventListener('click', function (e) { if (!e.target.closest('.contact-float')) options.classList.remove('show'); });
+    })();
     AOS.init({ duration: 800, once: true, offset: 60 });
 
     // 导航栏滚动
