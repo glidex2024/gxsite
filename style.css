@@ -2399,6 +2399,13 @@ main {
   pointer-events: auto;
 }
 
+/* Desktop: keep Contact clear of the fixed JSKI assistant and its panel. */
+@media (min-width: 769px) {
+  .contact-float {
+    right: 430px;
+  }
+}
+
 .contact-main-btn {
   width: 70px;
   height: 70px;
